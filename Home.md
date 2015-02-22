@@ -8,7 +8,7 @@ desk*
 ## The desk
 
 The desk consists of a rectangular wooden board. The wood thickness should be
-enough to clear differentiate what is on the board and what has fallen from
+enough to clearly differentiate what is on the board and what has fallen from
 it. The desk is black and the perimeter is marked with a 2cm white line.
 The center of the desk is marked with a gray line. The desk is populated
 with an assortment of objects that simulate common things found on a
