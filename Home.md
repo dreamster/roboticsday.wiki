@@ -30,3 +30,4 @@ matter.
 
 * The robot with the highest amount of points at the end of the round
   wins the title of "best cleaning robot".
+
