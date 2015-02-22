@@ -14,7 +14,7 @@ The center of the desk is marked with a gray line. The desk is populated
 with an assortment of objects that simulate common things found on a
 desk.
 
-![desk_image_concept](https://cloud.githubusercontent.com/assets/764126/6319334/c59648aa-ba97-11e4-8098-56a916467a9b.png)
+[[images/desk_board.png]]
 
 ## Process
 
@@ -31,5 +31,5 @@ matter.
 * The robot with the highest amount of points at the end of the round
   wins the title of "best cleaning robot".
 
-Example of a board with desktop items and the deamster
+Example of a board with desktop items and the Dreamster
 [[images/desk_board_with_objects.png]]
