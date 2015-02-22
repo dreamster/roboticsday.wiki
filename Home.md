@@ -31,3 +31,5 @@ matter.
 * The robot with the highest amount of points at the end of the round
   wins the title of "best cleaning robot".
 
+Example of a board with desktop items and the deamster
+[[images/desk_board_with_objects.png]]
