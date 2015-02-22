@@ -7,8 +7,8 @@ desk*
 
 ## The desk
 
-The desk consists of a rectangular wodden board. The wood thikness should be
-enogh to clear differentiate what is on the board and what has fellen from
+The desk consists of a rectangular wooden board. The wood thickness should be
+enough to clear differentiate what is on the board and what has fallen from
 it. The desk is black and the perimeter is marked with a 2cm white line.
 The center of the desk is marked with a gray line. The desk is populated
 with an assortment of objects that simulate common things found on a
@@ -24,7 +24,7 @@ the objects from it. The order in which the objects are pushed does not
 matter.
 
 * Each Dreamster has a fixed amount of time on the desk. Points are
-  asigned to the robots according to the amount of objects that are
+  assigned to the robots according to the amount of objects that are
   cleared from the desk. If the robot clears all the obstacles, the
   remaining time will be added to the total points.
 
